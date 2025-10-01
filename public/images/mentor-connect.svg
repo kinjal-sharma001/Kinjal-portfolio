@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#0a0a0a"/>
+  <rect x="60" y="60" width="1480" height="780" rx="32" fill="url(#g)" opacity="0.25"/>
+  <g fill="#fff" opacity="0.9">
+    <text x="120" y="200" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700">Mentor Connect</text>
+    <text x="120" y="280" font-family="Inter, Arial, sans-serif" font-size="28" opacity="0.85">Frontend • React • UI/UX</text>
+  </g>
+  <g opacity="0.65">
+    <circle cx="1350" cy="240" r="120" fill="#818cf8"/>
+    <circle cx="1420" cy="640" r="90" fill="#f472b6"/>
+    <circle cx="1160" cy="520" r="60" fill="#f59e0b"/>
+  </g>
+</svg>
+
